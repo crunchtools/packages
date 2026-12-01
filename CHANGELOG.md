@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Fixed
 
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
 - A publish no longer re-signs RPMs already in the repository. Each
   signature carries a timestamp, so every publish changed every RPM under its
   old URL, and for the CDN's ten-minute cache dnf could fetch old bytes
