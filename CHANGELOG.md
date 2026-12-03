@@ -15,6 +15,7 @@ All notable changes to this project are documented here. The format follows
   against new metadata and fail with "checksum doesn't match".
 
 ### Changed
+- ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
 - Gatehouse triage receives the review job's result (`review_result`), so a PR whose review died before posting anything is held instead of passing.
 
 - Added the per-repo constitution as a v1.18.0 manifest (Package Repository):
